@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inquiry | Titan Fitness</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Inter:wght@400;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white pt-5">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top transition-nav py-3">
+        <div class="container border-bottom border-secondary pb-2">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">Titan Fitness</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="providers.html">Trainers</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Inquiry</a></li>
+                    <li class="nav-item ms-lg-4"><a class="btn btn-danger rounded-0 px-4 fw-bold" href="contact.html">JOIN NOW</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 pt-5">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="p-5 border border-secondary shadow-lg bg-dark">
+                    <h2 class="text-uppercase fw-black mb-4">Service <span class="text-danger">Inquiry</span></h2>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label text-white-50 small">Full Name</label>
+                            <input type="text" class="form-control bg-transparent text-white border-secondary rounded-0" placeholder="Enter name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white-50 small">Email Address</label>
+                            <input type="email" class="form-control bg-transparent text-white border-secondary rounded-0" placeholder="name@email.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white-50 small">Interested Service</label>
+                            <select class="form-select bg-transparent text-white border-secondary rounded-0">
+                                <option class="bg-dark">Personal Training</option>
+                                <option class="bg-dark">Yoga Classes</option>
+                                <option class="bg-dark">Gym Membership</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white-50 small">Message</label>
+                            <textarea class="form-control bg-transparent text-white border-secondary rounded-0" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100 rounded-0 fw-bold py-3 mt-3">SEND INQUIRY</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h2 class="text-uppercase fw-black mb-4">Find <span class="text-danger">Us</span></h2>
+                <div class="ratio ratio-16x9 border border-secondary mb-4 shadow">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7723.153055419503!2d121.12873901540053!3d14.566192455881284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c71326128e99%3A0x20a20c9c206c4ff5!2sAnytime%20Fitness%20SM%20City%20Taytay!5e0!3m2!1sen!2sph!4v1772794478528!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="text-white-50">
+                    <p class="mb-1"><strong class="text-white">Address:</strong> SM Taytay IT Park, Manila E Rd, Barangay Dolores, Taytay, 1920 Rizal</p>
+                    <p class="mb-1"><strong class="text-white">Phone:</strong> 09215031505</p>
+                    <p><strong class="text-white">Email:</strong> anytimefitness.ph</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="bg-black py-4 border-top border-secondary mt-5">
+        <div class="container text-center text-md-start">
+            <div class="row text-white-50 small">
+                <div class="col-md-6">&copy; 2026 Titan Fitness Hub</div>
+                <div class="col-md-6 text-md-end">Dev: John Andrei  | IT S121L | 2025-2026</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        window.onscroll = function() {
+            var nav = document.querySelector('.transition-nav');
+            if (window.pageYOffset > 50) { nav.classList.add('nav-scrolled'); }
+            else { nav.classList.remove('nav-scrolled'); }
+        };
+    </script>
+</body>
+</html>
